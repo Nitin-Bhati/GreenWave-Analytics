@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Web Carbon Emission Monitoring",
+  "version": "2.4",
+  "description": "Track and monitor carbon emissions associated with internet data usage to reduce your digital carbon footprint.",
+  "permissions": [
+    "storage",
+    "webRequest",
+    "alarms",
+    "tabs",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Carbon Footprint Monitor",
+    "default_badge_text": "0",
+    "default_badge_background_color": "#4CAF50"
+  }
+}
+
+     
